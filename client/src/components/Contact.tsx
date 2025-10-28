@@ -1,45 +1,6 @@
-import { useState } from "react";
-import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
 import { MapPin, Phone, Mail, Clock, Instagram, Facebook } from "lucide-react";
-import { useToast } from "@/hooks/use-toast";
 
 export default function Contact() {
-  const { toast } = useToast();
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    date: "",
-    time: "",
-    guests: "",
-    message: "",
-  });
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    console.log("Reservation form submitted:", formData);
-    toast({
-      title: "Reservation Requested!",
-      description: "We'll contact you shortly to confirm your reservation.",
-    });
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      date: "",
-      time: "",
-      guests: "",
-      message: "",
-    });
-  };
-
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
 
   return (
     <section id="contact" className="py-16 md:py-24 lg:py-32 bg-card">
@@ -49,11 +10,11 @@ export default function Contact() {
             Visit Us
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-            Reserve your table or get in touch with us
+            Come visit us and experience authentic Indian cuisine
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div>
             <div className="aspect-video rounded-lg bg-muted mb-6 overflow-hidden">
               <iframe
@@ -142,114 +103,36 @@ export default function Contact() {
             </div>
           </div>
 
-          <Card className="p-6 md:p-8">
-            <h3 className="font-serif text-2xl md:text-3xl font-semibold mb-6 text-foreground">
-              Reserve a Table
-            </h3>
-            <form onSubmit={handleSubmit} className="space-y-4">
-              <div>
-                <Label htmlFor="name">Name *</Label>
-                <Input
-                  id="name"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  required
-                  data-testid="input-name"
-                />
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                  <Label htmlFor="phone">Phone *</Label>
-                  <Input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    value={formData.phone}
-                    onChange={handleChange}
-                    required
-                    data-testid="input-phone"
-                  />
-                </div>
-                <div>
-                  <Label htmlFor="email">Email *</Label>
-                  <Input
-                    id="email"
-                    name="email"
-                    type="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                    data-testid="input-email"
-                  />
-                </div>
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                  <Label htmlFor="date">Date *</Label>
-                  <Input
-                    id="date"
-                    name="date"
-                    type="date"
-                    value={formData.date}
-                    onChange={handleChange}
-                    required
-                    data-testid="input-date"
-                  />
-                </div>
-                <div>
-                  <Label htmlFor="time">Time *</Label>
-                  <Input
-                    id="time"
-                    name="time"
-                    type="time"
-                    value={formData.time}
-                    onChange={handleChange}
-                    required
-                    data-testid="input-time"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <Label htmlFor="guests">Number of Guests *</Label>
-                <Input
-                  id="guests"
-                  name="guests"
-                  type="number"
-                  min="1"
-                  max="20"
-                  value={formData.guests}
-                  onChange={handleChange}
-                  required
-                  data-testid="input-guests"
-                />
-              </div>
-
-              <div>
-                <Label htmlFor="message">Special Requests</Label>
-                <Textarea
-                  id="message"
-                  name="message"
-                  value={formData.message}
-                  onChange={handleChange}
-                  placeholder="Dietary restrictions, allergies, special occasions..."
-                  rows={4}
-                  data-testid="input-message"
-                />
-              </div>
-
-              <Button type="submit" className="w-full" size="lg" data-testid="button-submit-reservation">
-                Request Reservation
-              </Button>
-
-              <p className="text-sm text-muted-foreground text-center">
-                Or call us at <a href="tel:+15551234567" className="text-primary hover:underline">(555) 123-4567</a> to book
+          <div className="space-y-8">
+            <div className="text-center lg:text-left">
+              <h3 className="font-serif text-2xl md:text-3xl font-semibold mb-4 text-foreground">
+                Get In Touch
+              </h3>
+              <p className="text-base md:text-lg text-muted-foreground">
+                We'd love to hear from you! Call us to place an order or inquire about our menu.
               </p>
-            </form>
-          </Card>
+            </div>
+            
+            <div className="flex flex-col gap-4">
+              <a
+                href="tel:+15551234567"
+                className="inline-flex items-center justify-center gap-3 px-6 py-4 bg-primary text-primary-foreground rounded-lg hover-elevate active-elevate-2 transition-all font-semibold text-lg"
+                data-testid="button-call-now"
+              >
+                <Phone className="w-5 h-5" />
+                Call to Order: (555) 123-4567
+              </a>
+              
+              <a
+                href="mailto:info@spiceofindia.com"
+                className="inline-flex items-center justify-center gap-3 px-6 py-4 bg-card border border-border text-foreground rounded-lg hover-elevate active-elevate-2 transition-all font-semibold"
+                data-testid="button-email"
+              >
+                <Mail className="w-5 h-5" />
+                Email Us
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -35,15 +35,6 @@ export default function Hero() {
           >
             View Menu
           </Button>
-          <Button
-            size="lg"
-            variant="outline"
-            className="px-8 md:px-10 py-3 md:py-4 text-base md:text-lg rounded-full bg-white/10 backdrop-blur-md border-white/30 text-white hover:bg-white/20"
-            onClick={() => scrollToSection("contact")}
-            data-testid="button-reserve-table"
-          >
-            Reserve Table
-          </Button>
         </div>
       </div>
 
