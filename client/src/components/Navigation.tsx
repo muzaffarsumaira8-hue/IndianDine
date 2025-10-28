@@ -33,7 +33,7 @@ export default function Navigation() {
           <div className="flex items-center justify-between h-16 md:h-20">
             <div className="flex items-center gap-2">
               <h1 className="font-serif text-2xl md:text-3xl font-bold text-primary">
-                Spice of India
+                Lajawab
               </h1>
             </div>
 
@@ -69,9 +69,9 @@ export default function Navigation() {
             </div>
 
             <div className="hidden md:flex items-center gap-4">
-              <a href="tel:+15551234567" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+              <a href="tel:+36300918401" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
                 <Phone className="w-4 h-4" />
-                <span>(555) 123-4567</span>
+                <span>+36 30 091 8401</span>
               </a>
               <Button onClick={() => scrollToSection("contact")} data-testid="button-order-now">
                 Order Now
@@ -120,9 +120,9 @@ export default function Navigation() {
             >
               Contact
             </button>
-            <a href="tel:+15551234567" className="flex items-center gap-2 text-xl text-muted-foreground">
+            <a href="tel:+36300918401" className="flex items-center gap-2 text-xl text-muted-foreground">
               <Phone className="w-5 h-5" />
-              <span>(555) 123-4567</span>
+              <span>+36 30 091 8401</span>
             </a>
             <Button size="lg" onClick={() => scrollToSection("contact")} data-testid="button-mobile-order">
               Order Now

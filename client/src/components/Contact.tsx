@@ -18,14 +18,14 @@ export default function Contact() {
           <div>
             <div className="aspect-video rounded-lg bg-muted mb-6 overflow-hidden">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9476519598093!2d-73.99185368459395!3d40.74844097932847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2725.3744857461524!2d21.2777!3d46.6464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47448e3c9e3b5b5b%3A0x1234567890abcdef!2sGyula%2C%20V%C3%A1rosh%C3%A1z%20u.%2017-19%2C%205700!5e0!3m2!1sen!2shu!4v1234567890123!5m2!1sen!2shu"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Restaurant Location"
+                title="Lajawab étterem helye"
               />
             </div>
 
@@ -33,10 +33,10 @@ export default function Contact() {
               <div className="flex items-start gap-4">
                 <MapPin className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
                 <div>
-                  <h3 className="font-semibold mb-1 text-foreground">Address</h3>
+                  <h3 className="font-semibold mb-1 text-foreground">Cím (Address)</h3>
                   <p className="text-sm md:text-base text-muted-foreground">
-                    123 Curry Lane<br />
-                    New York, NY 10001
+                    5700 Gyula<br />
+                    Városház u. 17-19
                   </p>
                 </div>
               </div>
@@ -44,11 +44,11 @@ export default function Contact() {
               <div className="flex items-start gap-4">
                 <Clock className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
                 <div>
-                  <h3 className="font-semibold mb-1 text-foreground">Hours</h3>
+                  <h3 className="font-semibold mb-1 text-foreground">Nyitvatartás (Hours)</h3>
                   <div className="text-sm md:text-base text-muted-foreground space-y-1">
-                    <p>Monday - Thursday: 11:00 AM - 10:00 PM</p>
-                    <p>Friday - Saturday: 11:00 AM - 11:00 PM</p>
-                    <p>Sunday: 12:00 PM - 9:00 PM</p>
+                    <p>Hétfő - Csütörtök: 11:00 - 22:00</p>
+                    <p>Péntek - Szombat: 11:00 - 23:00</p>
+                    <p>Vasárnap: 12:00 - 21:00</p>
                   </div>
                 </div>
               </div>
@@ -56,12 +56,12 @@ export default function Contact() {
               <div className="flex items-start gap-4">
                 <Phone className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
                 <div>
-                  <h3 className="font-semibold mb-1 text-foreground">Phone</h3>
+                  <h3 className="font-semibold mb-1 text-foreground">Telefon (Phone)</h3>
                   <a
-                    href="tel:+15551234567"
+                    href="tel:+36300918401"
                     className="text-sm md:text-base text-primary hover:underline"
                   >
-                    (555) 123-4567
+                    +36 30 091 8401
                   </a>
                 </div>
               </div>
@@ -71,10 +71,10 @@ export default function Contact() {
                 <div>
                   <h3 className="font-semibold mb-1 text-foreground">Email</h3>
                   <a
-                    href="mailto:info@spiceofindia.com"
+                    href="mailto:info@lajawab.hu"
                     className="text-sm md:text-base text-primary hover:underline"
                   >
-                    info@spiceofindia.com
+                    info@lajawab.hu
                   </a>
                 </div>
               </div>
@@ -115,21 +115,21 @@ export default function Contact() {
             
             <div className="flex flex-col gap-4">
               <a
-                href="tel:+15551234567"
+                href="tel:+36300918401"
                 className="inline-flex items-center justify-center gap-3 px-6 py-4 bg-primary text-primary-foreground rounded-lg hover-elevate active-elevate-2 transition-all font-semibold text-lg"
                 data-testid="button-call-now"
               >
                 <Phone className="w-5 h-5" />
-                Call to Order: (555) 123-4567
+                Hívjon rendeléshez: +36 30 091 8401
               </a>
               
               <a
-                href="mailto:info@spiceofindia.com"
+                href="mailto:info@lajawab.hu"
                 className="inline-flex items-center justify-center gap-3 px-6 py-4 bg-card border border-border text-foreground rounded-lg hover-elevate active-elevate-2 transition-all font-semibold"
                 data-testid="button-email"
               >
                 <Mail className="w-5 h-5" />
-                Email Us
+                Email küldése
               </a>
             </div>
           </div>

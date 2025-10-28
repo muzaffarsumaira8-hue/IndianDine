@@ -5,60 +5,75 @@ import { Leaf, Milk, Wheat, Download } from "lucide-react";
 
 const categories = [
   {
-    id: "appetizers",
-    name: "Appetizers",
-    items: [
-      { name: "Vegetable Samosas", description: "Crispy pastries filled with spiced potatoes and peas", price: "$6.99", dietary: ["vegan"] },
-      { name: "Chicken Tikka", description: "Marinated chicken pieces grilled in tandoor", price: "$9.99", dietary: [] },
-      { name: "Paneer Pakora", description: "Cottage cheese fritters with mint chutney", price: "$7.99", dietary: ["vegetarian"] },
-      { name: "Onion Bhaji", description: "Crispy onion fritters with tangy tamarind sauce", price: "$5.99", dietary: ["vegan"] },
-    ],
-  },
-  {
     id: "mains",
-    name: "Main Courses",
+    name: "Főételek (Main Dishes)",
     items: [
-      { name: "Butter Chicken", description: "Tender chicken in creamy tomato sauce", price: "$15.99", dietary: ["gluten-free"] },
-      { name: "Lamb Rogan Josh", description: "Slow-cooked lamb in aromatic spice blend", price: "$17.99", dietary: ["gluten-free"] },
-      { name: "Palak Paneer", description: "Cottage cheese in fresh spinach curry", price: "$13.99", dietary: ["vegetarian", "gluten-free"] },
-      { name: "Chicken Biryani", description: "Fragrant basmati rice with spiced chicken", price: "$14.99", dietary: ["gluten-free"] },
-      { name: "Dal Makhani", description: "Black lentils slow-cooked with cream and butter", price: "$11.99", dietary: ["vegetarian", "gluten-free"] },
-      { name: "Vegetable Korma", description: "Mixed vegetables in rich cashew cream sauce", price: "$12.99", dietary: ["vegetarian", "gluten-free"] },
+      { name: "Aloo Gobi", description: "Potato and cauliflower curry", price: "1 800 Ft", dietary: ["vegetarian", "vegan"] },
+      { name: "Daal", description: "Spiced lentils", price: "1 800 Ft", dietary: ["vegetarian", "vegan"] },
+      { name: "Chicken Tikka Masala", description: "Marinated chicken in creamy spiced sauce", price: "2 500 Ft", dietary: [] },
+      { name: "Chicken Curry", description: "Traditional chicken curry", price: "2 500 Ft", dietary: [] },
+      { name: "Chicken Biryani", description: "Basmati rice flavored with chicken and spices", price: "2 700 Ft", dietary: [] },
+      { name: "Chapli Kebab", description: "Traditional spiced meat patty", price: "1 500 Ft", dietary: [] },
     ],
   },
   {
-    id: "breads",
-    name: "Breads",
+    id: "snacks",
+    name: "Snack",
     items: [
-      { name: "Garlic Naan", description: "Tandoor-baked bread with garlic and butter", price: "$3.99", dietary: [] },
-      { name: "Plain Naan", description: "Classic tandoor-baked flatbread", price: "$2.99", dietary: [] },
-      { name: "Roti", description: "Whole wheat flatbread", price: "$2.49", dietary: ["vegan"] },
-      { name: "Cheese Naan", description: "Naan stuffed with mozzarella cheese", price: "$4.99", dietary: ["vegetarian"] },
+      { name: "Csirke Croc", description: "Crispy spiced chicken bites", price: "1 200 Ft", dietary: [] },
+      { name: "Burger", description: "Chicken-based burger", price: "1 500 Ft", dietary: [] },
+      { name: "Krumpli", description: "French fries", price: "500 Ft", dietary: ["vegetarian", "vegan"] },
+    ],
+  },
+  {
+    id: "sides",
+    name: "Köret (Sides)",
+    items: [
+      { name: "Rizs", description: "Steamed rice", price: "500 Ft", dietary: ["vegetarian", "vegan", "gluten-free"] },
+      { name: "Naan", description: "Traditional flatbread", price: "500 Ft", dietary: ["vegetarian"] },
+    ],
+  },
+  {
+    id: "deals",
+    name: "Deals",
+    items: [
+      { name: "Thali", description: "Naan + Chicken Tikka Masala + Salad", price: "3 000 Ft", dietary: [] },
+      { name: "Snacky Tray", description: "Croc chicken + Potatoes + Burger + Sauce", price: "2 500 Ft", dietary: [] },
+    ],
+  },
+  {
+    id: "sauces",
+    name: "Szószok (Sauces)",
+    items: [
+      { name: "Piros chili szósz", description: "Red chili sauce", price: "300 Ft", dietary: ["vegetarian", "vegan"] },
+      { name: "Zöld chili szósz", description: "Green chili sauce", price: "300 Ft", dietary: ["vegetarian", "vegan"] },
+      { name: "Majonéz", description: "Mayonnaise", price: "300 Ft", dietary: ["vegetarian"] },
+      { name: "Ketchup", description: "Ketchup", price: "300 Ft", dietary: ["vegetarian", "vegan"] },
     ],
   },
   {
     id: "desserts",
-    name: "Desserts",
+    name: "Desszertek (Desserts)",
     items: [
-      { name: "Gulab Jamun", description: "Sweet milk dumplings in rose-flavored syrup", price: "$5.99", dietary: ["vegetarian"] },
-      { name: "Rasmalai", description: "Cottage cheese patties in sweet milk sauce", price: "$6.99", dietary: ["vegetarian", "gluten-free"] },
-      { name: "Kheer", description: "Traditional rice pudding with cardamom", price: "$4.99", dietary: ["vegetarian", "gluten-free"] },
+      { name: "Gulab Jamun", description: "Sweet milk balls in flavored syrup", price: "800 Ft", dietary: ["vegetarian"] },
+      { name: "Kheer", description: "Indian rice pudding", price: "800 Ft", dietary: ["vegetarian", "gluten-free"] },
     ],
   },
   {
     id: "beverages",
-    name: "Beverages",
+    name: "Italok (Beverages)",
     items: [
-      { name: "Mango Lassi", description: "Refreshing yogurt drink with mango", price: "$4.99", dietary: ["vegetarian", "gluten-free"] },
-      { name: "Masala Chai", description: "Spiced Indian tea with milk", price: "$3.49", dietary: ["vegetarian", "gluten-free"] },
-      { name: "Sweet Lassi", description: "Traditional yogurt drink", price: "$3.99", dietary: ["vegetarian", "gluten-free"] },
-      { name: "Soft Drinks", description: "Coke, Sprite, Fanta", price: "$2.49", dietary: ["vegan", "gluten-free"] },
+      { name: "Lassi", description: "Indian yogurt drink", price: "800 Ft", dietary: ["vegetarian", "gluten-free"] },
+      { name: "Chai", description: "Indian tea", price: "800 Ft", dietary: ["vegetarian"] },
+      { name: "Fanta", description: "Orange soda", price: "500 Ft", dietary: ["vegan"] },
+      { name: "Sprite", description: "Lemon-lime soda", price: "500 Ft", dietary: ["vegan"] },
+      { name: "Pepsi", description: "Cola", price: "500 Ft", dietary: ["vegan"] },
     ],
   },
 ];
 
 export default function Menu() {
-  const [activeCategory, setActiveCategory] = useState("appetizers");
+  const [activeCategory, setActiveCategory] = useState("mains");
 
   const getDietaryIcon = (type: string) => {
     switch (type) {
