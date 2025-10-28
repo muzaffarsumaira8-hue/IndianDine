@@ -4,14 +4,12 @@ import naanImage from "@assets/generated_images/Assorted_naan_breads_a536ff1e.pn
 import palakPaneerImage from "@assets/generated_images/Palak_paneer_curry_17608484.png";
 import tandooriImage from "@assets/generated_images/Tandoori_chicken_platter_79a7e005.png";
 import samosaImage from "@assets/generated_images/Samosas_with_chutneys_4a899d04.png";
-import interiorImage from "@assets/generated_images/Restaurant_interior_ambiance_b6efd4ce.png";
 import lassiImage from "@assets/generated_images/Mango_lassi_beverage_47f2daaa.png";
 import heroImage from "@assets/generated_images/Indian_feast_spread_overhead_9c455f80.png";
 
 const images = [
   { src: biryaniImage, alt: "Chicken Biryani" },
   { src: butterChickenImage, alt: "Butter Chicken" },
-  { src: interiorImage, alt: "Restaurant Interior" },
   { src: tandooriImage, alt: "Tandoori Chicken" },
   { src: naanImage, alt: "Assorted Naan" },
   { src: palakPaneerImage, alt: "Palak Paneer" },
